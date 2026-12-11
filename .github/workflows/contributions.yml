@@ -1,0 +1,40 @@
+name: Tokyo Night contributions
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '23 6 * * *'
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/contributions.yml'
+permissions:
+  contents: write
+concurrency:
+  group: contribution-art
+  cancel-in-progress: false
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: Platane/snk/svg-only@v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            assets/snake.svg?palette=github-dark&color_snake=%23bb9af7&color_dots=%2324283b,%23414868,%23565f89,%237aa2f7,%237dcfff
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      - uses: yoshi389111/github-profile-3d-contrib@0.9.0
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          USERNAME: ${{ github.repository_owner }}
+      - name: Publish artwork
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/snake.svg profile-3d-contrib/profile-night-view.svg
+          if ! git diff --cached --quiet; then
+            git commit -m "chore: refresh contribution artwork"
+            git pull --rebase origin main
+            git push origin HEAD:main
+          fi
