@@ -2,7 +2,7 @@
 
 ![Banner](https://capsule-render.vercel.app/api?type=waving&color=0:1a1b26,50:414868,100:bb9af7&height=200&section=header&text=netoodiBR&fontSize=52&fontColor=c0caf5)
 
-![Typing](https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1200&color=7DCFFF&center=true&vCenter=true&width=600&lines=Welcome+to+my+digital+universe;Backend+%7C+Mobile+%7C+Cloud;Always+learning.+Always+building.)
+![Typing](https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1200&color=7DCFFF&center=true&vCenter=true&width=600&lines=Welcome+to+my+digital+universe;Backend+%7C+Cloud+%7C+Web;Always+learning.+Always+building.)
 
 ![Visitors](https://komarev.com/ghpvc/?username=netoodiBR&color=7aa2f7&style=flat-square)
 
@@ -10,7 +10,7 @@
 
 ## 🌙 My philosophy
 
-Explorando desenvolvimento backend, aplicações mobile e infraestrutura cloud.
+Explorando desenvolvimento backend, aplicações web e infraestrutura cloud.
 
 ```java
 while (alive) {
@@ -25,11 +25,10 @@ while (alive) {
 
 <div align="center">
 
-![Languages](https://skillicons.dev/icons?i=python,js,ts,html,css,sass,angular&theme=dark)
+![Languages](https://skillicons.dev/icons?i=python,js,html,css&theme=dark)
 
 ![Tools](https://skillicons.dev/icons?i=fastapi,postgres,linux,nginx,git,github,nodejs&theme=dark)
 
-![Ionic](https://img.shields.io/badge/Ionic-1a1b26?style=for-the-badge&logo=ionic&logoColor=7aa2f7)
 ![LXD](https://img.shields.io/badge/LXD-1a1b26?style=for-the-badge&logoColor=bb9af7)
 
 </div>
@@ -39,7 +38,7 @@ while (alive) {
 <div align="center">
 
 <img width="49%" alt="Stats" src="https://github-readme-stats.vercel.app/api?username=netoodiBR&show_icons=true&theme=tokyonight&hide_border=true" />
-<img width="49%" alt="Languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=netoodiBR&layout=compact&theme=tokyonight&hide_border=true" />
+<img width="49%" alt="Linguagens dos repositórios (excluindo projetos acadêmicos mobile)" src="https://github-readme-stats.vercel.app/api/top-langs/?username=netoodiBR&layout=compact&exclude_repo=pokemon-mobile,biblioteca-harry-potter&hide=typescript&theme=tokyonight&hide_border=true" />
 
 ![Streak](https://streak-stats.demolab.com?user=netoodiBR&theme=tokyonight&hide_border=true)
 
@@ -52,9 +51,23 @@ while (alive) {
 | Projeto | Tecnologias |
 |---|---|
 | [Cloud Task API](https://github.com/netoodiBR/API-de-tarefas-) | FastAPI · PostgreSQL · LXD · Nginx |
-| [Pokémon Mobile](https://github.com/netoodiBR/pokemon-mobile) | Ionic · Angular · PokéAPI |
-| [Biblioteca Harry Potter](https://github.com/netoodiBR/biblioteca-harry-potter) | Ionic · Angular · TypeScript |
 | [The Best Album](https://github.com/netoodiBR/thebestalbum) | HTML · CSS · JavaScript |
+
+## 🐍 Contribution snake
+
+<div align="center">
+
+![Contribution snake](./assets/snake.svg)
+
+</div>
+
+## 🌃 3D contribution skyline
+
+<div align="center">
+
+![3D contributions](./profile-3d-contrib/profile-night-view.svg)
+
+</div>
 
 <div align="center">
 
