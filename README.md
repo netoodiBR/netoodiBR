@@ -10,8 +10,6 @@
 
 ## 🌙 My philosophy
 
-Explorando desenvolvimento backend, aplicações web e infraestrutura cloud.
-
 ```java
 while (alive) {
     learn();
