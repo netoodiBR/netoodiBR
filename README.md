@@ -71,7 +71,7 @@ while (alive) {
 
 <div align="center">
 
-<!-- Beethoven: após enviar assets/beethoven.gif, inserir <img src="./assets/beethoven.gif" width="250" alt="Beethoven conducting" /> aqui. -->
+<img src="./assets/beethoven.gif" width="250" alt="Beethoven conducting" />
 
 ![Footer](https://capsule-render.vercel.app/api?type=waving&color=0:bb9af7,50:414868,100:1a1b26&height=110&section=footer)
 
