@@ -4,6 +4,8 @@
 
 ![Typing](https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1200&color=7DCFFF&center=true&vCenter=true&width=600&lines=Welcome+to+my+digital+universe;Backend+%7C+Cloud+%7C+Web;Always+learning.+Always+building.)
 
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-24283b?style=for-the-badge&logo=linkedin&logoColor=7aa2f7)](https://www.linkedin.com/in/inaldo-neto/)
+
 ![Visitors](https://komarev.com/ghpvc/?username=netoodiBR&color=7aa2f7&style=flat-square)
 
 </div>
@@ -36,7 +38,7 @@ while (alive) {
 <div align="center">
 
 <img width="49%" alt="Stats" src="https://github-readme-stats.vercel.app/api?username=netoodiBR&show_icons=true&theme=tokyonight&hide_border=true" />
-<img width="49%" alt="Linguagens dos repositórios (excluindo projetos acadêmicos mobile)" src="https://github-readme-stats.vercel.app/api/top-langs/?username=netoodiBR&layout=compact&exclude_repo=pokemon-mobile,biblioteca-harry-potter&hide=typescript&theme=tokyonight&hide_border=true" />
+<img width="49%" alt="Top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=netoodiBR&layout=compact&exclude_repo=pokemon-mobile,biblioteca-harry-potter&hide=typescript&theme=tokyonight&hide_border=true" />
 
 ![Streak](https://streak-stats.demolab.com?user=netoodiBR&theme=tokyonight&hide_border=true)
 
@@ -68,6 +70,8 @@ while (alive) {
 </div>
 
 <div align="center">
+
+<!-- Beethoven: após enviar assets/beethoven.gif, inserir <img src="./assets/beethoven.gif" width="250" alt="Beethoven conducting" /> aqui. -->
 
 ![Footer](https://capsule-render.vercel.app/api?type=waving&color=0:bb9af7,50:414868,100:1a1b26&height=110&section=footer)
 
