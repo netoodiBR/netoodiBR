@@ -1,0 +1,17 @@
+{
+  "type": "normal",
+  "fileName": "profile-summer.svg",
+  "backgroundColor": "#102a43",
+  "foregroundColor": "#fff3db",
+  "strongColor": "#ffd166",
+  "weakColor": "#91c9cb",
+  "radarColor": "#2ec4b6",
+  "growingAnimation": true,
+  "contribColors": [
+    "#203c50",
+    "#225c72",
+    "#268e99",
+    "#2ec4b6",
+    "#85e4d4"
+  ]
+}
