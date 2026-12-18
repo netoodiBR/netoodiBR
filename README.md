@@ -4,9 +4,9 @@
 
 ![Typing](https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1200&color=2EC4B6&center=true&vCenter=true&width=600&lines=Welcome+to+my+digital+universe;Backend+%7C+Cloud+%7C+Web;Always+learning.+Always+building.)
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-102a43?style=for-the-badge&logo=linkedin&logoColor=2ec4b6)](https://www.linkedin.com/in/inaldo-neto/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-2ec4b6?style=for-the-badge&logo=linkedin&logoColor=102a43)](https://www.linkedin.com/in/inaldo-neto/)
 
-![Visitors](https://komarev.com/ghpvc/?username=netoodiBR&color=2ec4b6&style=flat-square)
+![Visitors](https://komarev.com/ghpvc/?username=netoodiBR&color=ff8c69&style=for-the-badge)
 
 </div>
 
@@ -37,29 +37,31 @@ while (alive) {
 
 <div align="center">
 
-<img width="49%" alt="Stats" src="https://github-readme-stats.vercel.app/api?username=netoodiBR&show_icons=true&bg_color=102a43&title_color=ffd166&text_color=fff3db&icon_color=2ec4b6&hide_border=true" />
-<img width="49%" alt="Top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=netoodiBR&layout=compact&exclude_repo=pokemon-mobile,biblioteca-harry-potter&hide=typescript&bg_color=102a43&title_color=ffd166&text_color=fff3db&icon_color=2ec4b6&hide_border=true" />
+<img width="49%" alt="Stats" src="https://github-readme-stats.vercel.app/api?username=netoodiBR&show_icons=true&bg_color=163950&title_color=ffd166&text_color=fff3db&icon_color=2ec4b6&hide_border=true" />
+<img width="49%" alt="Top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=netoodiBR&layout=compact&exclude_repo=pokemon-mobile,biblioteca-harry-potter&hide=typescript&bg_color=163950&title_color=ffd166&text_color=fff3db&icon_color=2ec4b6&hide_border=true" />
 
-![Streak](https://streak-stats.demolab.com?user=netoodiBR&background=102a43&ring=ff8c69&fire=ffd166&currStreakLabel=2ec4b6&currStreakNum=fff3db&sideNums=fff3db&sideLabels=2ec4b6&dates=fff3db&hide_border=true)
+![Streak](https://streak-stats.demolab.com?user=netoodiBR&background=163950&ring=ff8c69&fire=ffd166&currStreakLabel=2ec4b6&currStreakNum=fff3db&sideNums=fff3db&sideLabels=2ec4b6&dates=fff3db&hide_border=true)
 
-![Activity](https://github-readme-activity-graph.vercel.app/graph?username=netoodiBR&bg_color=102a43&color=fff3db&line=2ec4b6&point=ffd166&area_color=2ec4b6&area=true&hide_border=true)
+![Activity](https://github-readme-activity-graph.vercel.app/graph?username=netoodiBR&bg_color=163950&color=fff3db&line=ff8c69&point=ffd166&area_color=ff8c69&area=true&hide_border=true)
 
 </div>
 
 ## 🚀 Featured projects
 
-| Project | Highlights | Stack |
-|---|---|---|
-| [Cloud Task API](https://github.com/netoodiBR/API-de-tarefas-) | REST API, private cloud, reverse proxy and database isolation | FastAPI · PostgreSQL · LXD · Nginx |
-| [The Best Album](https://github.com/netoodiBR/thebestalbum) | Browser game inspired by The Beach Boys' *Pet Sounds*, with score and timer | HTML · CSS · JavaScript |
+<div align="center">
+
+<a href="https://github.com/netoodiBR/API-de-tarefas-"><img width="48%" src="./assets/cloud-card.svg" alt="Cloud Task API — FastAPI, PostgreSQL, LXD and Nginx" /></a>
+<a href="https://github.com/netoodiBR/thebestalbum"><img width="48%" src="./assets/album-card.svg" alt="The Best Album — a browser game inspired by Pet Sounds by The Beach Boys" /></a>
 
 [![All repositories](https://img.shields.io/badge/Explore%20repositories-102a43?style=flat-square&logo=github&logoColor=2ec4b6)](https://github.com/netoodiBR?tab=repositories)
+
+</div>
 
 ## 🐍 Contribution snake
 
 <div align="center">
 
-![Contribution snake](./assets/snake.svg)
+<img width="100%" src="./assets/snake.svg" alt="Contribution snake" />
 
 </div>
 
@@ -75,7 +77,7 @@ while (alive) {
 
 <img src="./assets/beethoven.gif" width="360" alt="Beethoven conducting" />
 
-![Footer](https://capsule-render.vercel.app/api?type=waving&color=0:ff8c69,50:ffd166,100:2ec4b6&height=110&section=footer)
+![Summer waves](./assets/summer-footer.svg)
 
 **Always learning. Always building.**
 
