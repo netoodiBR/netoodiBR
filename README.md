@@ -78,7 +78,7 @@ while (alive) {
 <img src="./assets/beethoven.gif" width="360" alt="Beethoven conducting" />
 
 <p><em>“Let us do what is right, devote our best efforts to achieving the unattainable, develop to the fullest the gifts God has given us, and never stop learning.”</em></p>
-<p><sub>— Attributed to Ludwig van Beethoven</sub></p>
+<p><sub>— Ludwig van Beethoven</sub></p>
 
 ![Summer waves](./assets/summer-footer.svg)
 
