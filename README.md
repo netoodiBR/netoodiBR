@@ -1,16 +1,16 @@
 <div align="center">
 
-![Banner](https://capsule-render.vercel.app/api?type=waving&color=0:1a1b26,50:414868,100:bb9af7&height=200&section=header&text=netoodiBR&fontSize=52&fontColor=c0caf5)
+![Sunset over the ocean](./assets/summer-banner.svg)
 
-![Typing](https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1200&color=7DCFFF&center=true&vCenter=true&width=600&lines=Welcome+to+my+digital+universe;Backend+%7C+Cloud+%7C+Web;Always+learning.+Always+building.)
+![Typing](https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1200&color=2EC4B6&center=true&vCenter=true&width=600&lines=Welcome+to+my+digital+universe;Backend+%7C+Cloud+%7C+Web;Always+learning.+Always+building.)
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-24283b?style=for-the-badge&logo=linkedin&logoColor=7aa2f7)](https://www.linkedin.com/in/inaldo-neto/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-102a43?style=for-the-badge&logo=linkedin&logoColor=2ec4b6)](https://www.linkedin.com/in/inaldo-neto/)
 
-![Visitors](https://komarev.com/ghpvc/?username=netoodiBR&color=7aa2f7&style=flat-square)
+![Visitors](https://komarev.com/ghpvc/?username=netoodiBR&color=2ec4b6&style=flat-square)
 
 </div>
 
-## 🌙 My philosophy
+## ☀️ My philosophy
 
 ```java
 while (alive) {
@@ -29,7 +29,7 @@ while (alive) {
 
 ![Tools](https://skillicons.dev/icons?i=fastapi,postgres,linux,nginx,git,github,nodejs&theme=dark)
 
-![LXD](https://img.shields.io/badge/LXD-1a1b26?style=for-the-badge&logoColor=bb9af7)
+![LXD](https://img.shields.io/badge/LXD-102a43?style=for-the-badge&logoColor=ffd166)
 
 </div>
 
@@ -37,21 +37,23 @@ while (alive) {
 
 <div align="center">
 
-<img width="49%" alt="Stats" src="https://github-readme-stats.vercel.app/api?username=netoodiBR&show_icons=true&theme=tokyonight&hide_border=true" />
-<img width="49%" alt="Top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=netoodiBR&layout=compact&exclude_repo=pokemon-mobile,biblioteca-harry-potter&hide=typescript&theme=tokyonight&hide_border=true" />
+<img width="49%" alt="Stats" src="https://github-readme-stats.vercel.app/api?username=netoodiBR&show_icons=true&bg_color=102a43&title_color=ffd166&text_color=fff3db&icon_color=2ec4b6&hide_border=true" />
+<img width="49%" alt="Top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=netoodiBR&layout=compact&exclude_repo=pokemon-mobile,biblioteca-harry-potter&hide=typescript&bg_color=102a43&title_color=ffd166&text_color=fff3db&icon_color=2ec4b6&hide_border=true" />
 
-![Streak](https://streak-stats.demolab.com?user=netoodiBR&theme=tokyonight&hide_border=true)
+![Streak](https://streak-stats.demolab.com?user=netoodiBR&background=102a43&ring=ff8c69&fire=ffd166&currStreakLabel=2ec4b6&currStreakNum=fff3db&sideNums=fff3db&sideLabels=2ec4b6&dates=fff3db&hide_border=true)
 
-![Activity](https://github-readme-activity-graph.vercel.app/graph?username=netoodiBR&bg_color=1a1b26&color=bb9af7&line=7aa2f7&point=7dcfff&area=true&hide_border=true)
+![Activity](https://github-readme-activity-graph.vercel.app/graph?username=netoodiBR&bg_color=102a43&color=fff3db&line=2ec4b6&point=ffd166&area_color=2ec4b6&area=true&hide_border=true)
 
 </div>
 
 ## 🚀 Featured projects
 
-| Projeto | Tecnologias |
-|---|---|
-| [Cloud Task API](https://github.com/netoodiBR/API-de-tarefas-) | FastAPI · PostgreSQL · LXD · Nginx |
-| [The Best Album](https://github.com/netoodiBR/thebestalbum) | HTML · CSS · JavaScript |
+| Project | Highlights | Stack |
+|---|---|---|
+| [Cloud Task API](https://github.com/netoodiBR/API-de-tarefas-) | REST API, private cloud, reverse proxy and database isolation | FastAPI · PostgreSQL · LXD · Nginx |
+| [The Best Album](https://github.com/netoodiBR/thebestalbum) | Browser game inspired by The Beach Boys' *Pet Sounds*, with score and timer | HTML · CSS · JavaScript |
+
+[![All repositories](https://img.shields.io/badge/Explore%20repositories-102a43?style=flat-square&logo=github&logoColor=2ec4b6)](https://github.com/netoodiBR?tab=repositories)
 
 ## 🐍 Contribution snake
 
@@ -61,11 +63,11 @@ while (alive) {
 
 </div>
 
-## 🌃 3D contribution skyline
+## 🌊 3D contribution skyline
 
 <div align="center">
 
-![3D contributions](./profile-3d-contrib/profile-night-view.svg)
+![3D contributions](./profile-3d-contrib/profile-summer.svg)
 
 </div>
 
@@ -73,7 +75,7 @@ while (alive) {
 
 <img src="./assets/beethoven.gif" width="360" alt="Beethoven conducting" />
 
-![Footer](https://capsule-render.vercel.app/api?type=waving&color=0:bb9af7,50:414868,100:1a1b26&height=110&section=footer)
+![Footer](https://capsule-render.vercel.app/api?type=waving&color=0:ff8c69,50:ffd166,100:2ec4b6&height=110&section=footer)
 
 **Always learning. Always building.**
 
